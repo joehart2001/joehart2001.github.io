@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Joseph Hart’s research on machine learning for atomistic simulation, open-source software and disordered carbon at the University of Cambridge."
+    />
+    <title>Joseph Hart · Computational materials physics</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <script src="assets/carbon.js" defer></script>
+    <script src="viewer.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a class="brand" target="_blank" rel="noopener noreferrer" href="#top">Joseph Hart</a>
+        <nav aria-label="Main navigation">
+          <a target="_blank" rel="noopener noreferrer" href="#work">Projects</a
+          ><a target="_blank" rel="noopener noreferrer" href="#papers">Publications</a
+          ><a target="_blank" rel="noopener noreferrer" href="#cv">CV</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <section class="intro" aria-labelledby="name">
+        <div class="bio">
+          <div class="role">
+            <img src="assets/joseph-hart.png" alt="" width="48" height="48" />
+            <div>Physics PhD researcher<span>University of Cambridge</span></div>
+          </div>
+          <h1 id="name">Joseph Hart<span aria-hidden="true">.</span></h1>
+          <p>
+            I build and test machine-learning models for atomistic simulation. At Cambridge, I study how
+            these models behave in disordered carbon and develop open-source tools to benchmark them.
+          </p>
+          <div class="profile-links">
+            <a class="icon-link" target="_blank" rel="noopener noreferrer" href="https://github.com/joehart2001" title="GitHub">
+              <img src="assets/github.svg" width="24" height="24" alt="Joseph Hart on GitHub" />
+            </a>
+            <a class="icon-link" target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=0BacFVQAAAAJ" title="Google Scholar">
+              <img src="assets/google-scholar.svg" width="24" height="24" alt="Joseph Hart on Google Scholar" />
+            </a>
+            <a class="icon-link" target="_blank" rel="noopener noreferrer" href="mailto:jh2536@cam.ac.uk" title="Email Joseph Hart">
+              <img src="assets/email.svg" width="24" height="24" alt="Email Joseph Hart" />
+            </a>
+          </div>
+        </div>
+        <figure class="specimen">
+          <div class="viewer-head">
+            <span>Nanoporous carbon</span><span class="atoms" id="atom-count">1,728 atoms</span>
+          </div>
+          <canvas
+            id="structure"
+            width="540"
+            height="310"
+            tabindex="0"
+            aria-label="Three-dimensional nanoporous carbon structure. Drag or use the arrow keys to rotate."
+            >Three-dimensional view of a nanoporous carbon structure.</canvas
+          >
+          <figcaption>
+            <span>Drag or use arrow keys to rotate</span
+            ><button type="button" id="reset">Reset view</button>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-head"><h2 id="work-title">Selected projects</h2></div>
+        <div class="projects">
+          <article class="project">
+            <h3>
+              <a
+                class="project-logo ml-peg"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://ml-peg.stfc.ac.uk/"
+                ><img src="assets/ml-peg.png" alt="ML-PEG" width="250" height="49"
+              /></a>
+            </h3>
+            <div class="project-meta">Benchmarking</div>
+            <p>
+              Compare interatomic potentials across materials and molecular systems, from prediction errors
+              to the physics they reproduce.
+            </p>
+            <div class="links">
+              <a target="_blank" rel="noopener noreferrer" href="https://ml-peg.stfc.ac.uk/">Benchmarks</a>
+              <a class="icon-link" target="_blank" rel="noopener noreferrer" href="https://github.com/ddmms/ml-peg" title="ML-PEG on GitHub">
+                <img src="assets/github.svg" width="20" height="20" alt="ML-PEG on GitHub" />
+              </a>
+            </div>
+          </article>
+          <article class="project">
+            <h3>
+              <a
+                class="project-logo"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://github.com/joehart2001/cuRDF"
+                ><img src="assets/curdf.svg" alt="cuRDF" width="400" height="120"
+              /></a>
+            </h3>
+            <div class="project-meta">Simulation tools</div>
+            <p>
+              Calculate radial distribution functions on a GPU from ASE structures or MDAnalysis
+              trajectories.
+            </p>
+            <div class="links">
+              <a class="icon-link" target="_blank" rel="noopener noreferrer" href="https://github.com/joehart2001/cuRDF" title="cuRDF on GitHub">
+                <img src="assets/github.svg" width="20" height="20" alt="cuRDF on GitHub" />
+              </a>
+            </div>
+          </article>
+          <article class="project">
+            <h3>
+              <a
+                class="project-logo"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://github.com/joehart2001/poretorch"
+                ><img src="assets/poretorch.svg" alt="PoreTorch" width="400" height="120"
+              /></a>
+            </h3>
+            <div class="project-meta">Porous materials</div>
+            <p>
+              Calculate geometric pore-size distributions from atomistic structures and trajectories, with
+              support for both GPU and CPU execution.
+            </p>
+            <div class="links">
+              <a class="icon-link" target="_blank" rel="noopener noreferrer" href="https://github.com/joehart2001/poretorch" title="PoreTorch on GitHub">
+                <img src="assets/github.svg" width="20" height="20" alt="PoreTorch on GitHub" />
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="papers" aria-labelledby="papers-title">
+        <div class="section-head">
+          <h2 id="papers-title">Publications</h2>
+        </div>
+        <ul class="papers">
+          <li>
+            <span class="year">2026</span>
+            <div>
+              <h3>
+                <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2610.26701"
+                  >Challenging Atomistic Foundation Models on Disordered Carbons</a
+                >
+              </h3>
+              <p>Joseph Hart, Samuel G. H. Brookes, Fabian L. Thiemann &amp; Christoph Schran</p>
+              <small>NeurIPS · Sim2Science workshop</small>
+            </div>
+          </li>
+          <li>
+            <span class="year">2026</span>
+            <div>
+              <h3>
+                <a
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href="https://www.nature.com/articles/s44328-026-00105-x"
+                  >NanoBoost: a wavelet transform-enhanced machine learning algorithm for nanopore
+                  sensing</a
+                >
+              </h3>
+              <p>Joseph Hart, Oliver P. Burman and colleagues</p>
+              <small>npj Biosensing</small>
+            </div>
+          </li>
+          <li>
+            <span class="year">2026</span>
+            <div>
+              <h3>
+                <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2602.19411"
+                  >MACE-POLAR-1: A Polarisable Electrostatic Foundation Model for Molecular Chemistry</a
+                >
+              </h3>
+              <p>Ilyes Batatia, William J. Baldwin, Domantas Kuryla, Joseph Hart and colleagues</p>
+              <small>arXiv</small>
+            </div>
+          </li>
+          <li>
+            <span class="year">2025</span>
+            <div>
+              <h3>
+                <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2510.25380"
+                  >Cross Learning between Electronic Structure Theories for Unifying Molecular, Surface, and
+                  Inorganic Crystal Foundation Force Fields</a
+                >
+              </h3>
+              <p>Ilyes Batatia, Chen Lin, Joseph Hart and colleagues</p>
+              <small>arXiv</small>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section education" id="cv" aria-labelledby="cv-title">
+        <div class="section-head">
+          <h2 id="cv-title">Academic CV</h2>
+        </div>
+        <dl>
+          <div>
+            <dt>2025–present</dt>
+            <dd>
+              PhD in Physics <span>University of Cambridge</span>
+              <p>
+                I develop and test interatomic potentials for nanoporous carbon electrodes in
+                supercapacitors, supervised by Christoph Schran and Fabian Thiemann.
+              </p>
+            </dd>
+          </div>
+          <div>
+            <dt>2024–2025</dt>
+            <dd>
+              MPhil in Scientific Computing <span>University of Cambridge · Distinction (79%)</span>
+              <p>
+                I developed ML-PEG with Gábor Csányi to benchmark foundation potentials across molecules and
+                materials. I held the Lennard-Jones Centre’s Ruth Lynden-Bell Scholarship.
+              </p>
+            </dd>
+          </div>
+          <div>
+            <dt>2020–2024</dt>
+            <dd>
+              MSci in Chemistry with Molecular Physics
+              <span>Imperial College London · First Class Honours (81%)</span>
+              <p>
+                My thesis on machine learning for nanopore sensing led to NanoBoost. I received the
+                departmental Prize for Excellence in Physical Chemistry in 2023 and 2024.
+              </p>
+            </dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <span>Joseph Hart · Cambridge, UK</span
+      ><a target="_blank" rel="noopener noreferrer" href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>
